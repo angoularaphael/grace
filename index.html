@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Joyeux 25 ans Blessing Pettang!</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+
+        body {
+
+            font-family: 'Montserrat', sans-serif;
+
+            background-color: #0f172a;
+
+            color: #f8fafc;
+
+            overflow-x: hidden;
+
+        }
+
+        .font-serif {
+
+            font-family: 'Playfair Display', serif;
+
+        }
+
+        .font-script {
+
+            font-family: 'Dancing Script', cursive;
+
+        }
+
+        .check-container {
+
+            background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+
+            color: #1e293b;
+
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+
+            border: 2px solid #e2e8f0;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+        .check-container::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+
+            left: 0;
+
+            right: 0;
+
+            bottom: 0;
+
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+
+            background-size: 20px 20px;
+
+            opacity: 0.1;
+
+            pointer-events: none;
+
+        }
+
+        .car-glow {
+
+            filter: drop-shadow(0 0 15px rgba(239, 68, 68, 0.6));
+
+        }
+
+        @keyframes float {
+
+            0%, 100% { transform: translateY(0); }
+
+            50% { transform: translateY(-10px); }
+
+        }
+
+        .animate-float {
+
+            animation: float 3s ease-in-out infinite;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- Header Section -->
+
+    <div class="text-center mb-12 animate-float">
+
+        <h1 class="text-5xl md:text-7xl font-serif font-bold text-red-500 mb-4 tracking-tight">
+
+            Blessing Pettang
+
+        </h1>
+
+        <p class="text-2xl md:text-3xl font-light text-slate-300">
+
+            Célébrons tes <span class="text-red-400 font-bold">25 ans</span> d'élégance
+
+        </p>
+
+    </div>
+
+
+
+    <!-- Message Section -->
+
+    <div class="max-w-2xl w-full text-center mb-12 bg-white/5 backdrop-blur-sm border border-white/10 p-6 rounded-2xl animate-float" style="animation-delay: 0.5s;">
+
+        <div class="text-red-500 text-3xl mb-3">❤️</div>
+
+        <p class="text-xl md:text-2xl font-light italic text-slate-200 leading-relaxed">
+
+            "Pour témoigner notre amour, nous t'offrons ce chèque pour participer à l'achat de ta voiture. Nous espérons que ce sera la fin de <span class='text-red-400 font-medium'>'école publique, dans 1000 svp'</span> dans nos oreilles !"
+
+        </p>
+
+    </div>
+
+
+
+    <!-- The Check -->
+
+    <div class="check-container w-full max-w-4xl rounded-xl p-8 md:p-12 mb-12 transform transition hover:scale-[1.02] duration-500">
+
+        <div class="flex justify-between items-start mb-8 border-b border-slate-300 pb-4">
+
+            <div>
+
+                <h2 class="text-xl font-bold uppercase tracking-widest text-slate-500">Banque du Bonheur</h2>
+
+                <p class="text-xs text-slate-400 italic">Succursale de l'Anniversaire Royal</p>
+
+            </div>
+
+            <div class="text-right">
+
+                <div class="text-2xl font-serif font-bold text-slate-800 border-2 border-slate-800 px-4 py-1">
+
+                    # 1 200 000
+
+                </div>
+
+                <p class="text-xs text-slate-500 mt-1 uppercase tracking-tighter">Montant en chiffres</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="space-y-6">
+
+            <div class="flex flex-wrap items-end gap-2">
+
+                <span class="text-sm font-semibold uppercase text-slate-500">Payer à l'ordre de:</span>
+
+                <span class="text-3xl font-script text-red-600 border-b-2 border-dotted border-slate-400 flex-grow min-w-[200px] pb-1">
+
+                    Blessing Pettang
+
+                </span>
+
+            </div>
+
+
+
+            <div class="flex flex-wrap items-end gap-2">
+
+                <span class="text-sm font-semibold uppercase text-slate-500">La somme de:</span>
+
+                <span class="text-2xl font-serif text-slate-800 border-b-2 border-dotted border-slate-400 flex-grow min-w-[200px] pb-1">
+
+                    Un Million Deux Cent Mille
+
+                </span>
+
+            </div>
+
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6">
+
+                <div class="space-y-4">
+
+                    <div class="flex items-end gap-2">
+
+                        <span class="text-sm font-semibold uppercase text-slate-500">Pour:</span>
+
+                        <span class="text-lg font-medium text-slate-700 border-b-2 border-dotted border-slate-400 flex-grow pb-1">
+
+                            Sa Nouvelle Voiture Rouge 🚗💨
+
+                        </span>
+
+                    </div>
+
+                    <p class="text-[10px] text-slate-400 leading-tight">
+
+                        Ce chèque est émis à l'occasion d'un quart de siècle de vie. Non transférable mais infiniment précieux. 
+
+                        Valable pour l'achat de rêves et de carrosseries rutilantes.
+
+                    </p>
+
+                </div>
+
+                <div class="flex flex-col items-center justify-end">
+
+                    <div class="w-full text-center">
+
+                        <span class="text-2xl font-script text-slate-800 italic">Signature de l'Amitié</span>
+
+                        <div class="h-0.5 bg-slate-800 w-full mt-1"></div>
+
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1">Émetteur Officiel</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Watermark -->
+
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.03] pointer-events-none rotate-12">
+
+            <span class="text-9xl font-bold uppercase whitespace-nowrap">JOYEUX ANNIVERSAIRE</span>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Red Car Celebration -->
+
+    <div class="text-center space-y-6">
+
+        <div class="relative inline-block">
+
+            <span class="text-6xl md:text-8xl car-glow">🚗</span>
+
+            <div class="absolute -top-4 -right-4 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full animate-bounce">
+
+                NEW!
+
+            </div>
+
+        </div>
+
+        <p class="text-slate-400 max-w-lg mx-auto italic">
+
+            "Que la route soit longue, belle et parsemée de succès au volant de ta nouvelle voiture rouge."
+
+        </p>
+
+        <button onclick="celebrate()" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full transition-all transform hover:scale-110 active:scale-95 shadow-lg shadow-red-900/50">
+
+            Faire sauter le champagne ! 🥂
+
+        </button>
+
+    </div>
+
+
+
+    <script>
+
+        function celebrate() {
+
+            const duration = 3 * 1000;
+
+            const animationEnd = Date.now() + duration;
+
+            const defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+
+
+
+            function randomInRange(min, max) {
+
+                return Math.random() * (max - min) + min;
+
+            }
+
+
+
+            const interval = setInterval(function() {
+
+                const timeLeft = animationEnd - Date.now();
+
+
+
+                if (timeLeft <= 0) {
+
+                    return clearInterval(interval);
+
+                }
+
+
+
+                const particleCount = 50 * (timeLeft / duration);
+
+                // since particles fall down, start a bit higher than random
+
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 } }));
+
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 } }));
+
+            }, 250);
+
+        }
+
+
+
+        // Auto-celebrate on load
+
+        window.onload = celebrate;
+
+    </script>
+
+</body>
+
+</html>
